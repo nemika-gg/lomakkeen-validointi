@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rekisteröitymislomake</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Rekisteröitymislomake</h1>
+        <p>Siirry kentästä toiseen tab-näppäimellä.</p>
+
+        <form id="lomake" novalidate>
+            <p>
+                <label for="kayttajaId">Käyttäjä ID:</label>
+                <input type="text" id="kayttajaId">
+                <span id="kayttajaIdVirhe" class="virhe"></span>
+            </p>
+
+            <p>
+                <label for="salasana">Salasana:</label>
+                <input type="password" id="salasana">
+                <span id="salasanaVirhe" class="virhe"></span>
+            </p>
+
+            <p>
+                <label for="nimi">Nimi:</label>
+                <input type="text" id="nimi">
+                <span id="nimiVirhe" class="virhe"></span>
+            </p>
+
+            <p>
+                <label for="osoite">Osoite:</label>
+                <input type="text" id="osoite">
+                <span id="osoiteVirhe" class="virhe"></span>
+            </p>
+
+            <p>
+                <label for="maa">Maa:</label>
+                <select id="maa">
+                    <option value="">(Valitse maa)</option>
+                    <option value="Suomi">Suomi</option>
+                    <option value="Ruotsi">Ruotsi</option>
+                    <option value="Viro">Viro</option>
+                </select>
+                <span id="maaVirhe" class="virhe"></span>
+            </p>
+
+            <p>
+                <label for="postinumero">Postinumero:</label>
+                <input type="text" id="postinumero">
+                <span id="postinumeroVirhe" class="virhe"></span>
+            </p>
+
+            <p>
+                <label for="sahkoposti">Sähköposti:</label>
+                <input type="text" id="sahkoposti">
+                <span id="sahkopostiVirhe" class="virhe"></span>
+            </p>
+
+            <p>
+                <span class="label">Sukupuoli:</span>
+                <label><input type="radio" name="sukupuoli"> Mies</label>
+                <label><input type="radio" name="sukupuoli"> Nainen</label>
+                <span id="sukupuoliVirhe" class="virhe"></span>
+            </p>
+
+            <p>
+                <span class="label">Kieli:</span>
+                <label><input type="checkbox" name="kieli"> Suomi</label>
+                <label><input type="checkbox" name="kieli"> Muu kuin suomi</label>
+                <span id="kieliVirhe" class="virhe"></span>
+            </p>
+
+            <p>
+                <label for="lisatiedot">Lisätietoja:</label>
+                <textarea id="lisatiedot" rows="8"></textarea>
+            </p>
+
+            <button type="submit">Lähetä</button>
+            <p id="onnistui"></p>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
